@@ -1,6 +1,6 @@
 # 故事线提纲：从唯一动力到节点
 
-> 综合两份周提纲（2026-W49）：[qtclass/outlines/founder.md](../../qtclass/outlines/founder.md)、[qtadmin/outlines/founder.md](../../qtadmin/outlines/founder.md)。筛选材料见 [2026-week49-selected.md](../materials/2026-week49-selected.md)。
+> 综合两份周提纲（2026-W49）：[qtclass/outlines/founder.md](../../qtclass/outlines/founder.md)、[qtadmin/outlines/founder.md](../../qtadmin/outlines/founder.md)。筛选材料见 [2026-week49.md](../materials/2026-week49.md)。
 
 ## 主线
 
